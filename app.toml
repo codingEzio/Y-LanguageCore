@@ -1,0 +1,17 @@
+id = "languagecore"
+name = "Y-LanguageCore"
+kind = "lib"
+status = "active"
+managed = true
+exempt = false
+autostart = false
+data_paths = []
+config_paths = ["./go.mod"]
+git_policy = "private"
+
+[backup]
+"policy" = "preserve in place"
+
+[package]
+"profile" = "tree"
+"inputs" = ["controls", "go.mod", "go.sum", "search.ts"]
